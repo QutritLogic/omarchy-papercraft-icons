@@ -28,6 +28,7 @@ Each file is named after the app's `Icon=` value:
 - `org.coolercontrol.CoolerControl`
 - `p12-librarian`
 - `proton-mail`
+- `qfound`
 - `qommander`
 - `qv4l2`
 - `qvidcap`
